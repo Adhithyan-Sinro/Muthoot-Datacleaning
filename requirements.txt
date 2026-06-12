@@ -1,0 +1,6 @@
+xlrd
+openpyxl
+python-dotenv
+pandas
+psycopg2-binary
+sqlalchemy
